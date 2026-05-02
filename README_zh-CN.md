@@ -7,7 +7,7 @@
 ## 功能特性
 
 - 🎬 GIF 转 SVGA 格式转换
-- 🖼️ 支持 WebP 和 PNG 图片格式
+- 🖼️ 支持 PNG 图片格式
 - 📊 可调节帧数限制
 - 👁️ SVGA 实时预览
 - 📱 响应式设计，支持移动端
@@ -66,7 +66,6 @@ python main.py
 - `file`: GIF 文件（必填）
 - `session_id`: 会话标识符（必填）
 - `max_frames_limit`: 最大帧数限制（可选，默认：0 = 不限制）
-- `use_webp`: 使用 WebP 格式（可选，默认：true）
 
 **响应：**
 - Content-Type: `application/octet-stream`

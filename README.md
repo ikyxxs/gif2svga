@@ -7,7 +7,7 @@ A modern web application for converting GIF animations to SVGA format with real-
 ## Features
 
 - 🎬 Convert GIF to SVGA format
-- 🖼️ Support WebP and PNG image formats
+- 🖼️ Support PNG image formats
 - 📊 Adjustable frame limit control
 - 👁️ Real-time SVGA preview
 - 📱 Responsive design with mobile-friendly UI
@@ -66,7 +66,6 @@ Convert a GIF file to SVGA format.
 - `file`: GIF file (required)
 - `session_id`: Session identifier (required)
 - `max_frames_limit`: Maximum number of frames (optional, default: 0 = unlimited)
-- `use_webp`: Use WebP format for images (optional, default: true)
 
 **Response:**
 - Content-Type: `application/octet-stream`
@@ -78,7 +77,6 @@ curl -X POST "http://localhost:8000/api/convert" \
   -F "file=@animation.gif" \
   -F "session_id=test123" \
   -F "max_frames_limit=30" \
-  -F "use_webp=true" \
   --output output.svga
 ```
 
